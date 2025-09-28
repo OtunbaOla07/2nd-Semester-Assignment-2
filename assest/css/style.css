@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Montserrat;
+   }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #222;
+  color: white;
+}
+
+.cart {`
+position: relative;
+font-size: 1.5rem;
+cursor: pointer;
+}
+
+h4 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #9d9b9b;
+}
+.product-highlight {
+  padding: 2rem;
+  background: white;
+}
+
+.Image_header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.photo-label {
+  position: absolute;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: right;
+  align-content: center;
+  width: 380px;
+  height: 90px;
+  padding: 20px;
+  font-size: 2.3rem;
+  font-weight: 700;
+  z-index: 10;
+  background-color: #fffdfd;
+
+}
+
+.product-highlight img {
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+}
+
+
+.add-to-cart {
+  background: #000203;
+  color: white;
+  align-content: flex-end;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.related-products {
+  padding: 2rem;
+  background: #eee;
+}
+
+.thumbnails img {
+  width: 100px;
+  margin-right: 1rem;
+}
+
+.store {
+  display: flex;
+  padding: 2rem;
+}
+
+.filters {
+  width: 20%;
+  padding-right: 2rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  width: 80%;
+}
+
+.Product_Images {
+  width: 80%;
+  height: 70%;
+  object-fit: cover;
+
+}
+
+.product-card {
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.Product_Cart{
+  align-items: baseline;
+  background: #000203;
+  color: white;
+  align-content: flex-end;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.best-seller {
+  border: 2px solid gold;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+.pagination span {
+  margin: 0 0.5rem;
+  cursor: pointer;
+}
